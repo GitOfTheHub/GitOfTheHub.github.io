@@ -238,6 +238,26 @@ published:
 
 working:
 
+  - id: how-bad-consumption-based-asset-pricing
+    title: "How ‘Bad’ is Consumption Based Asset Pricing?"
+    authors:
+      - Harjoat S. Bhamra
+      - Peter Vaporakis
+      - Paul Whelan
+    year: 2026
+    links:
+      pdf: pdf/papers/bhamra-vaporakis-whelan-how-bad-is-consumption-based-asset-pricing.pdf
+
+  - id: subjective-taylor-rule-residuals
+    title: "Subjective Taylor Rule Residuals"
+    authors:
+      - Harjoat S. Bhamra
+      - Peter Vaporakis
+      - Paul Whelan
+    year: 2026
+    links:
+      pdf: pdf/papers/bhamra-vaporakis-whelan-subjective-taylor-rule-residuals.pdf
+
   - id: small-growth-distress
     title: "Small Growth and Distress Returns: Two Sides of the Same Coin?"
     authors:

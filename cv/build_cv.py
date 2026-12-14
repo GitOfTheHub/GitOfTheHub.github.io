@@ -152,7 +152,9 @@ def fmt_paper_unpublished(p: dict, status_label: str | None = None) -> str:
     authors = fmt_authors(p["authors"])
     title = tex_escape(p["title"])
     year = p["year"]
-    bits = [f"{authors}, {year}, \\enquote{{{title}.}}"]
+    # A title that already ends in ? or ! takes no closing period ("...Pricing?" not "...Pricing?.").
+    stop = "" if p["title"].rstrip().endswith(("?", "!")) else "."
+    bits = [f"{authors}, {year}, \\enquote{{{title}{stop}}}"]
     if status_label:
         bits.append(rf" (\textit{{{tex_escape(status_label)}}})")
     if p.get("status") and not status_label:
